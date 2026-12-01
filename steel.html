@@ -34,18 +34,18 @@
   .ds-sec{padding-top:0!important;padding-bottom:30px!important;}
   .ds-band{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:34px;padding:30px 38px;border-color:rgba(122,223,245,.30);background:linear-gradient(160deg,rgba(122,223,245,.10),rgba(255,255,255,.04) 55%,rgba(255,255,255,.02));}
   .ds-band .ds-ico{width:58px;height:58px;color:var(--cyan);display:block;clip-path:inset(0 0 0 0);}
-  .ds-band .lbl{color:var(--cyan);font-size:10px;letter-spacing:.18em;}
-  .ds-band h3{margin:8px 0 6px;font-size:clamp(22px,2.4vw,32px);font-weight:400;letter-spacing:-.03em;line-height:1.1;color:#fff;}
+  .ds-band .lbl{color:var(--cyan);font-size:clamp(32px,3.8vw,50px);font-weight:600;letter-spacing:-.025em;line-height:1.05;text-transform:none;}
+  .ds-band h3{margin:12px 0 6px;font-size:clamp(19px,1.8vw,24px);font-weight:400;letter-spacing:-.03em;line-height:1.1;color:#fff;}
   .ds-band h3 b{font-weight:600;}
   .ds-band p{margin:0;font-size:15px;line-height:1.55;color:#D9D1EE;max-width:560px;}
   .ds-band ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,auto);gap:8px;}
-  .ds-band li a{display:block;font-size:12px;letter-spacing:.04em;padding:6px 14px;border-radius:999px;border:1px solid rgba(122,223,245,.32);color:#BFEFFA;white-space:nowrap;text-decoration:none;transition:background-color .16s ease-out,border-color .16s ease-out;}
+  .ds-band li a{display:block;font-size:16px;font-weight:500;letter-spacing:.01em;padding:9px 18px;border-radius:999px;border:1px solid rgba(122,223,245,.32);color:#BFEFFA;white-space:nowrap;text-decoration:none;transition:background-color .16s ease-out,border-color .16s ease-out;}
   .ds-band li a::after{content:" ↓";opacity:.7;}
   @media(hover:hover){.ds-band li a:hover{background:rgba(122,223,245,.12);border-color:rgba(122,223,245,.6);}}
   .ds-band.reveal .ds-ico{clip-path:inset(100% 0 0 0);transition:clip-path .7s cubic-bezier(.23,1,.32,1) .25s;}
   .ds-band.reveal.in .ds-ico{clip-path:inset(0 0 0 0);}
   @media(prefers-reduced-motion:reduce){.ds-band.reveal .ds-ico{clip-path:none!important;transition:none!important;}}
-  @media(max-width:860px){.ds-band{grid-template-columns:1fr;gap:18px;padding:26px 24px;}.ds-band .ds-ico{width:40px;height:40px}.ds-band ul{display:flex;flex-wrap:wrap}}
+  @media(max-width:860px){.ds-band{grid-template-columns:1fr;gap:18px;padding:26px 24px;}.ds-band .ds-ico{width:40px;height:40px}.ds-band ul{display:flex;flex-wrap:wrap}.ds-band li a{font-size:15px;padding:8px 14px;white-space:normal}}
   .ds-badge{display:flex;align-items:center;gap:14px;margin-top:12px;padding:12px 14px;border-radius:16px;background:rgba(122,223,245,.07);border:1px solid rgba(122,223,245,.35);text-decoration:none;color:inherit;transition:background-color .16s ease-out,border-color .16s ease-out;}
   .ds-badge .ds-ico{width:30px;height:30px;color:var(--cyan);flex:none;}
   .ds-badge b{display:block;font-size:15px;font-weight:600;color:var(--cyan);letter-spacing:-.01em;}
@@ -53,6 +53,23 @@
   .ds-badge .dl{margin-left:auto;flex:none;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);padding:7px 12px;border-radius:999px;border:1px solid rgba(122,223,245,.4);}
   .ds-badge:active{transform:scale(.99);}
   @media(hover:hover){.ds-badge:hover{background:rgba(122,223,245,.13);border-color:rgba(122,223,245,.6);}}
+  .ds-desc{margin-top:22px;padding-top:20px;border-top:1px solid rgba(122,223,245,.22);}
+  .ds-tag{font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.025em;line-height:1.1;color:var(--cyan);margin-bottom:12px;}
+  .ds-file{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:rgba(122,223,245,.08);border:1px solid rgba(122,223,245,.4);text-decoration:none;color:inherit;transition:background-color .16s ease-out,border-color .16s ease-out;}
+  .ds-file .ds-ico{width:34px;height:34px;color:var(--cyan);flex:none;}
+  .ds-file b{display:block;font-size:17px;font-weight:600;color:#fff;letter-spacing:-.01em;}
+  .ds-file span{display:block;font-size:13px;color:#D9D1EE;margin-top:3px;}
+  .ds-file .dl{margin-left:auto;flex:none;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);padding:8px 13px;border-radius:999px;border:1px solid rgba(122,223,245,.45);margin-top:0;}
+  .ds-file:active{transform:scale(.99);}
+  .ds-multi{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  .ds-multi a{display:flex;height:100%;box-sizing:border-box;align-items:center;gap:10px;padding:11px 14px;border-radius:14px;background:rgba(122,223,245,.08);border:1px solid rgba(122,223,245,.38);color:#fff;text-decoration:none;font-size:15px;font-weight:500;line-height:1.25;transition:background-color .16s ease-out,border-color .16s ease-out;}
+  .ds-multi a::after{content:"↓";margin-left:auto;color:var(--cyan);}
+  .ds-multi .ds-ico{width:22px;height:22px;color:var(--cyan);flex:none;}
+  .ds-multi a:active{transform:scale(.99);}
+  @media(hover:hover){.ds-multi a:hover{background:rgba(122,223,245,.15);border-color:rgba(122,223,245,.65);}}
+  @media(max-width:640px){.ds-multi{grid-template-columns:1fr}}
+  @media(hover:hover){.ds-file:hover{background:rgba(122,223,245,.15);border-color:rgba(122,223,245,.65);}}
+  @media(max-width:640px){.ds-file{flex-wrap:wrap;gap:12px}.ds-file .ds-ico{width:26px;height:26px}.ds-file>div{flex:1 1 calc(100% - 40px);min-width:0}.ds-file .dl{margin-left:0;flex:1 0 100%;text-align:center}}
   @media(max-width:640px){.ds-badge{gap:12px}.ds-badge .ds-ico{width:22px;height:22px}.ds-badge .dl{padding:6px 10px}}
   :root{--bg:#140E2C;--ink:#F3EFFB;--lilac:#C9A5F5;--violet:#A78BE0;--cyan:#7ADFF5;
     --muted:#D2C7EC;--muted2:#C9BDE5;--dim:#B9ABE0;--faint:#A393D6;--deep:#1B1140;--pad:60px;}
@@ -295,7 +312,7 @@
 
 <section class="hband"><div class="lbl crumb"><a href="products.html">Home — Products</a> — Steel</div>
 <h1>Steel machined parts,<br><b>to your drawing.</b></h1></section>
-<div class="catnav"><span class="lbl">Category</span><a href="products.html" class="">Rubber</a><a href="aluminium.html" class="">Aluminium</a><a href="steel.html" class="on">Steel</a></div>
+<div class="catnav"><span class="lbl">Category</span><a href="products.html" class="">Rubber</a><a href="steel.html" class="on">Steel</a><a href="aluminium.html" class="">Aluminium</a></div>
 <div class="mhero reveal" style="margin-top:22px">
   <div class="panel glass">
     <p class="intro">HELIX Engineering is a world class manufacturer of steel parts as per customer’s drawings and samples, in the steel varieties below and any other steel variety upon request.</p>
@@ -327,14 +344,14 @@
 
 <section class="cta-final glass">
   <h2>Tell us what <b>has to hold.</b></h2>
-  <p>Medium, pressure, temperature range and quantity. That is enough for us to specify a compound and send you a quote.</p>
+  <p>For rubber: medium, pressure, temperature range and quantity. For steel or aluminium: your drawing or sample, the grade and the quantity. That is enough for us to send you a quote.</p>
   <div style="margin-top:28px;"><button class="btn btn-lg btn-solid lbl" data-appt>Request a Quote</button></div>
 </section>
 <footer class="site-foot">
  <div class="foot-top">
   <div class="foot-brand"><div class="brand"><img class="mark" style="width:50px" src="helix-mark-white.png" alt=""><img class="word" style="width:80px" src="helix-wordmark-white.png" alt=""></div>
-   <p>Rubber, aluminium and steel parts, made to your drawing in Coimbatore since 1999. Shipped worldwide.</p></div>
-  <div class="foot-col"><div class="lbl">Explore</div><a href="products.html">Rubber parts</a><a href="aluminium.html">Aluminium parts</a><a href="steel.html">Steel parts</a><a href="about.html">About</a><a href="contact.html">Contact us</a></div>
+   <p>Custom rubber, steel and aluminium parts, made to your drawing in Coimbatore since 1999. Shipped worldwide.</p></div>
+  <div class="foot-col"><div class="lbl">Explore</div><a href="products.html">Rubber parts</a><a href="steel.html">Steel parts</a><a href="aluminium.html">Aluminium parts</a><a href="about.html">About</a><a href="contact.html">Contact us</a></div>
   <div class="foot-col"><div class="lbl">Legal</div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms &amp; conditions</a></div>
   <div class="foot-col"><div class="lbl">Get in touch</div><a href="mailto:sales@helixengineering.co.in">sales@helixengineering.co.in</a><a href="tel:+919003671545">(+91) 90036 71545</a><a href="https://wa.me/919003671545?text=Hello%20Helix%20Engineering%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener">WhatsApp us</a><span class="foot-addr">5/516 KNG Pudur Road,<br>Coimbatore 641108, Tamil Nadu, India</span><span class="foot-addr">Mon–Fri 09:00–18:00 · Sat–Sun 10:00–16:00</span></div>
  </div>
@@ -348,7 +365,7 @@
 <form onsubmit="return submitAppt(event)">
   <div class="row2"><div class="field"><label>Name</label><input required name="name" placeholder="Your name"></div><div class="field"><label>Company</label><input name="company" placeholder="Company"></div></div>
   <div class="row2"><div class="field"><label>Email</label><input required type="email" name="email" placeholder="you@company.com"></div><div class="field"><label>Phone</label><input name="phone" placeholder="Phone / WhatsApp"></div></div>
-  <div class="field"><label>Product of interest</label><input id="appt-product" name="product" placeholder="e.g. Viton O-Ring"></div>
+  <div class="field"><label>Product of interest</label><input id="appt-product" name="product" placeholder="e.g. Viton O-Ring, steel shaft, aluminium housing"></div>
   <div class="field"><label>Quantity</label><textarea class="qty" rows="1" id="appt-qty" name="qty" placeholder="Any Custom Quantity can be manufactured"></textarea></div>
   <div class="field"><label>Requirement</label><textarea id="appt-msg" name="message" placeholder="Medium, pressure, temperature range, quantity."></textarea></div>
   <button class="btn btn-lg btn-solid lbl" type="submit" style="width:100%;margin-top:4px;">Send quote request</button>
